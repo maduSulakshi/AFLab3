@@ -1,0 +1,26 @@
+<!DOCTYPE html> 
+<html> 
+ 
+<body> 
+ 
+    <h2>JavaScript Callback</h2> 
+ 
+<script> 
+ 
+//A callback is a function passed as an argument to another function and is called later, usually after something finishes. A callback can be used to make sure a function is not going to run before a task is completed, but will run right after the task has completed. This is a way to make sure certain code doesn't execute until other code has already finished.
+
+function greeting(name) { 
+  alert(`Hello, ${name}`); 
+} 
+ 
+function processUserInput(callback) { 
+  const name = prompt("Please enter your name."); 
+  callback(name); 
+} 
+ 
+processUserInput(greeting); 
+ 
+</script> 
+ 
+</body> 
+</html>
